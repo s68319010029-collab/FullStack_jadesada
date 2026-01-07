@@ -1,0 +1,43 @@
+{
+    "teacher": {
+      "name": "นาย เจษฎา ขุนวิเศษ",
+      "department": "แผนกเทคโนโลยีสารสนเทศ" 
+    },
+    "criteria": [
+      {
+        "id": 1,
+        "title": "การเตรียมการสอน",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+    {       
+        "id": 2,
+        "title": "การจัดกิจกรรมการเรียนรู้",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+    {
+        "id": 3,
+        "title": "การวัดผลและประเมินผล",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+      {
+        "id": 4,
+        "title": "การจัดการชั้นเรียน",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+      {
+        "id": 5,
+        "title": "การพัฒนาตนเอง",
+        "score": null,
+        "pass": true,
+        "note": ""
+    }
+ ]
+}
